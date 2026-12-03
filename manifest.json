@@ -1,0 +1,9 @@
+{
+  "name": "Ôn tập Quản trị học - Đề 3",
+  "short_name": "QTH Đề 3",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#172f4f",
+  "lang": "vi"
+}

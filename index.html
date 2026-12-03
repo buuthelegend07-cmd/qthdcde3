@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172f4f"><meta name="description" content="Website ôn tập Quản trị học đại cương - Đề 3, 50 câu trắc nghiệm.">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>Ôn tập Quản trị học - Đề 3</title>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><div class="brand-mark">QH</div><div class="brand-text"><strong>ÔN TẬP QUẢN TRỊ HỌC</strong><span>HUST · ĐỀ 3 · ĐỀ THẦY TRỌNG</span></div><button id="installBtn" class="install-btn hidden">Cài đặt</button></header>
+<main>
+<section id="home" class="screen active">
+ <div class="hero"><div class="eyebrow">NGÂN HÀNG TRẮC NGHIỆM</div><h1>Làm chủ Đề 3<br><em>Quản trị học đại cương</em></h1><p>50 câu · Câu 5–54 · Có giải thích sau mỗi lựa chọn</p><div class="hero-orb">50<span>CÂU</span></div></div>
+ <div class="stats-grid"><div class="stat-card"><span>Đã trả lời</span><strong id="doneStat">0</strong><small>/ 50 câu</small></div><div class="stat-card"><span>Câu trả lời đúng</span><strong id="correctStat">0</strong><small>theo đáp án tài liệu</small></div><div class="stat-card"><span>Câu cần ôn</span><strong id="wrongStat">0</strong><small>đang lưu trên thiết bị</small></div></div>
+ <div id="resumeCard" class="resume-card hidden"><div><strong>Phiên học đang dang dở</strong><p id="resumeInfo">Bạn có thể tiếp tục từ câu trước.</p></div><button id="resumeBtn" class="btn primary">Tiếp tục học</button></div>
+ <div class="section-heading"><div><span class="eyebrow">CHỌN CÁCH HỌC</span><h2>Bắt đầu ôn tập</h2></div></div>
+ <div class="mode-grid">
+  <button class="mode-card featured" data-mode="practice"><span class="mode-icon">✎</span><strong>Luyện tập</strong><span>Chọn đáp án, xem đúng/sai và giải thích ngay.</span><b>Bắt đầu <i>→</i></b></button>
+  <button class="mode-card" data-mode="exam"><span class="mode-icon">◷</span><strong>Thi thử</strong><span>50 câu trộn thứ tự, 53 phút, xem kết quả khi nộp.</span><b>Vào thi <i>→</i></b></button>
+  <button class="mode-card" data-mode="wrong"><span class="mode-icon">↻</span><strong>Ôn câu sai</strong><span>Làm lại các câu bạn từng trả lời sai.</span><b>Ôn lại <i>→</i></b></button>
+  <button class="mode-card" data-mode="all"><span class="mode-icon">▤</span><strong>Ngân hàng câu hỏi</strong><span>Tìm kiếm và mở nhanh từng câu trong đề.</span><b>Xem câu hỏi <i>→</i></b></button>
+ </div>
+ <div class="home-footer"><span>Tiến trình được tự động lưu trên trình duyệt này.</span><button id="resetBtn" class="text-button">Xóa tiến trình</button></div>
+</section>
+<section id="study" class="screen">
+ <div class="study-header"><button id="backBtn" class="back-button">← <span>Trang chủ</span></button><div id="modeLabel" class="mode-label">LUYỆN TẬP</div><div id="timer" class="timer hidden">53:00</div></div>
+ <div class="progress-wrap"><div class="progress-meta"><span id="counter">Câu 1 / 50</span><span id="progressText">0% đã trả lời</span></div><div class="progress-track"><div id="progressBar" class="progress-fill"></div></div></div>
+ <div id="allTools" class="search-area hidden"><input id="searchInput" type="search" placeholder="Tìm theo số câu hoặc nội dung..."><span id="searchCount"></span></div>
+ <div id="questionList" class="question-list hidden"></div>
+ <article id="questionCard" class="question-card"><div class="question-top"><span id="qNumber" class="question-number">CÂU 5</span><span id="answeredTag" class="question-hint">CHỌN MỘT ĐÁP ÁN</span></div><h2 id="questionText" class="question-text"></h2><div id="options" class="options"></div><div id="feedback" class="feedback hidden" aria-live="polite"></div></article>
+ <div class="study-controls"><button id="prevBtn" class="btn secondary">← Trước</button><button id="nextBtn" class="btn primary">Tiếp theo →</button><button id="submitBtn" class="btn primary hidden">Nộp bài</button></div>
+ <div class="study-note">Đáp án lựa chọn được xáo trộn mỗi lượt. Hệ thống chấm theo đáp án gốc của tài liệu.</div>
+</section>
+<section id="result" class="screen"><div class="result-card"><div class="result-icon">✓</div><div class="eyebrow">KẾT QUẢ THI THỬ</div><h1 id="scoreTitle">Hoàn thành!</h1><div id="scorePercent" class="score-percent">0%</div><p id="resultMessage"></p><div class="result-stats"><div><strong id="correctCount">0</strong><span>Đúng</span></div><div><strong id="wrongCount">0</strong><span>Sai</span></div><div><strong id="skipCount">0</strong><span>Bỏ qua</span></div></div><button id="homeBtn" class="btn primary wide">Về trang chủ</button><button id="resultWrongBtn" class="btn secondary wide">Ôn các câu sai</button></div></section>
+</main>
+<footer>Đề 3 · Quản trị học đại cương · Dữ liệu theo PDF bạn cung cấp</footer>
+</div>
+<script src="app.js"></script>
+</body></html>

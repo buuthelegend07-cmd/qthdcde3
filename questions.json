@@ -1,0 +1,602 @@
+[
+  {
+    "id": 5,
+    "question": "Khái niệm quản trị nào sau đây nhấn mạnh đến tính nghệ thuật của quản trị?",
+    "options": [
+      "Quản trị là tiến trình hoạch định, tổ chức, quản trị con người và kiểm tra các hoạt động nhằm hoàn thành mục tiêu.",
+      "Quản trị là sự tác động có chủ đích của chủ thể quản trị lên đối tượng quản trị nhằm giúp tổ chức đạt được mục tiêu chung một cách hiệu quả nhất.",
+      "Quản trị là nghệ thuật đạt được mục đích thông qua người khác.",
+      "Quản trị là quá trình làm việc với con người và các nguồn lực khác nhằm đạt được mục tiêu của tổ chức một cách có hiệu quả và hiệu suất."
+    ],
+    "answer": 2,
+    "explanation": "Đáp án C nhấn mạnh bản chất nghệ thuật của quản trị: nhà quản trị đạt mục đích thông qua người khác. Điều này đòi hỏi khả năng vận dụng con người, kinh nghiệm và cách xử lý linh hoạt trong từng tình huống."
+  },
+  {
+    "id": 6,
+    "question": "Tại Tập đoàn X, khi triển khai dự án sản xuất xe điện Y, Ban Giám đốc yêu cầu bộ phận sản xuất phải cắt giảm 15% chi phí nguyên vật liệu bằng cách tối ưu hóa quy trình lắp ráp, đồng thời bộ phận Marketing phải hoàn thành mục tiêu bán giao 50.000 xe ra thị trường đúng thời hạn. Theo quan điểm quản trị học đại cương, yêu cầu của Ban Giám đốc phản ánh mối quan hệ nào giữa hai bản chất cốt lõi của quản trị?",
+    "options": [
+      "Đạt được cả tính hiệu quả và tính hiệu suất.",
+      "Tối đa hóa tính hiệu năng của bộ phận sản xuất thông qua việc tập trung toàn bộ nguồn lực tài chính cho bộ phận Marketing.",
+      "Đánh đổi tính hiệu quả trong ngắn hạn để lấy tính hiệu suất trong dài hạn nhằm gia tăng thị phần ô tô điện.",
+      "Tập trung duy nhất vào tính hiệu suất vận hành nhà máy mà không quan tâm đến mức độ hoàn thành mục tiêu doanh số."
+    ],
+    "answer": 0,
+    "explanation": "Cắt giảm chi phí nguyên vật liệu là sử dụng nguồn lực tiết kiệm (hiệu suất); bán đủ 50.000 xe đúng hạn là hoàn thành mục tiêu (hiệu quả). Quản trị tốt cần đồng thời làm đúng mục tiêu và sử dụng nguồn lực hợp lý."
+  },
+  {
+    "id": 7,
+    "question": "Yếu tố nào sau đây thuộc về môi trường vi mô bên ngoài (môi trường tác nghiệp) của tổ chức?",
+    "options": [
+      "Hệ thống chính trị - pháp luật.",
+      "Công nghệ áp dụng.",
+      "Văn hóa – xã hội.",
+      "Nhà cung cấp."
+    ],
+    "answer": 3,
+    "explanation": "Nhà cung cấp nằm trong môi trường vi mô bên ngoài vì họ trực tiếp cung ứng đầu vào và ảnh hưởng đến hoạt động hằng ngày của tổ chức. Chính trị - pháp luật và văn hóa - xã hội thường được xếp vào môi trường vĩ mô."
+  },
+  {
+    "id": 8,
+    "question": "Chủ tịch Hội đồng Quản trị và Tổng Giám đốc thường được xếp vào cấp quản trị nào?",
+    "options": [
+      "Quản trị cấp cơ sở.",
+      "Quản trị viên cấp cao.",
+      "Quản trị cấp trung.",
+      "Quản trị cấp thừa hành."
+    ],
+    "answer": 1,
+    "explanation": "Chủ tịch HĐQT và Tổng Giám đốc thuộc cấp quản trị cao nhất. Họ quyết định định hướng, chiến lược và các vấn đề lớn có ảnh hưởng đến toàn tổ chức."
+  },
+  {
+    "id": 9,
+    "question": "Trong các vai trò của nhà quản trị theo Henry Mintzberg, vai trò \"Người phát ngôn\" thuộc nhóm vai trò nào?",
+    "options": [
+      "Tổ chức.",
+      "Lãnh đạo.",
+      "Kiểm soát.",
+      "Thông tin."
+    ],
+    "answer": 3,
+    "explanation": "Người phát ngôn truyền thông tin từ tổ chức ra bên ngoài, vì vậy thuộc nhóm vai trò thông tin của Mintzberg. Nhóm này còn có vai trò người thu thập và người phổ biến thông tin."
+  },
+  {
+    "id": 10,
+    "question": "Một Trưởng phòng Marketing đang thiết kế chiến dịch quảng cáo cho sản phẩm mới. Đây là ví dụ về vai trò nào của nhà quản trị theo Henry Mintzberg?",
+    "options": [
+      "Người lãnh đạo.",
+      "Doanh nhân.",
+      "Người phát ngôn.",
+      "Phân bổ nguồn lực."
+    ],
+    "answer": 1,
+    "explanation": "Thiết kế chiến dịch quảng cáo cho sản phẩm mới thể hiện vai trò doanh nhân: chủ động khởi xướng thay đổi, tìm kiếm cơ hội và triển khai sáng kiến để cải thiện hoạt động."
+  },
+  {
+    "id": 11,
+    "question": "Khi một nhà quản trị cấp trung đang dành thời gian để huấn luyện và động viên nhân viên cấp dưới, họ đang sử dụng chủ yếu kỹ năng nào?",
+    "options": [
+      "Kỹ năng kỹ thuật.",
+      "Kỹ năng khái quát.",
+      "Kỹ năng quan hệ (nhân sự).",
+      "Kỹ năng chuyên môn."
+    ],
+    "answer": 2,
+    "explanation": "Huấn luyện, động viên và làm việc với nhân viên cần kỹ năng quan hệ con người (nhân sự). Kỹ năng này giúp nhà quản trị giao tiếp, tạo động lực và phối hợp hiệu quả với người khác."
+  },
+  {
+    "id": 12,
+    "question": "Một doanh nghiệp đang phải đối mặt với sự gia tăng mạnh mẽ của chi phí nguyên vật liệu do lạm phát. Yếu tố này thuộc nhóm môi trường nào của tổ chức?",
+    "options": [
+      "Yếu tố nội bộ (vi mô).",
+      "Yếu tố công nghệ.",
+      "Yếu tố kinh tế (vĩ mô).",
+      "Yếu tố chính trị - pháp luật."
+    ],
+    "answer": 2,
+    "explanation": "Lạm phát làm tăng chi phí nguyên vật liệu là biến động của nền kinh tế, thuộc môi trường vĩ mô. Đây không phải yếu tố nội bộ vì doanh nghiệp không trực tiếp kiểm soát được mức lạm phát chung."
+  },
+  {
+    "id": 13,
+    "question": "Giả sử Giám đốc công ty của bạn ra quyết định thành lập một Ban Nghiên cứu Thị trường mới. Quyết định này là một ví dụ rõ ràng nhất cho chức năng quản trị nào?",
+    "options": [
+      "Lập kế hoạch.",
+      "Tổ chức.",
+      "Lãnh đạo.",
+      "Kiểm tra."
+    ],
+    "answer": 1,
+    "explanation": "Thành lập một ban nghiên cứu thị trường là thiết kế bộ phận và bố trí nguồn lực, nhiệm vụ trong tổ chức. Đó là chức năng tổ chức, không chỉ đơn thuần là xác định mục tiêu hay kiểm tra."
+  },
+  {
+    "id": 14,
+    "question": "Một Quản trị viên cấp cơ sở dành phần lớn thời gian hàng ngày để giám sát quy trình sản xuất và giải quyết các vấn đề kỹ thuật phát sinh. Họ cần ưu tiên phát triển kỹ năng nào nhất?",
+    "options": [
+      "Kỹ năng khái quát.",
+      "Kỹ năng nhân sự.",
+      "Kỹ năng tư duy.",
+      "Kỹ năng chuyên môn (kỹ thuật)."
+    ],
+    "answer": 3,
+    "explanation": "Quản trị viên cấp cơ sở giám sát công việc trực tiếp và xử lý vấn đề kỹ thuật tại hiện trường, nên cần kỹ năng chuyên môn/kỹ thuật nổi bật. Kỹ năng khái quát thường quan trọng hơn ở cấp quản trị cao."
+  },
+  {
+    "id": 15,
+    "question": "Khi một nhà quản lý lựa chọn một nhà cung cấp mới vì nhà cung cấp cũ liên tục tăng giá và chất lượng giảm sút, nhà quản trị đang thực hiện vai trò nào theo Mintzberg?",
+    "options": [
+      "Người đàm phán.",
+      "Người phát ngôn.",
+      "Giải quyết rắc rối.",
+      "Liên kết."
+    ],
+    "answer": 2,
+    "explanation": "Nhà quản trị đang xử lý một vấn đề phát sinh: nhà cung cấp hiện tại tăng giá và giảm chất lượng. Trong phân loại của Mintzberg, đây là vai trò giải quyết xáo trộn/rắc rối."
+  },
+  {
+    "id": 16,
+    "question": "Tại sao việc quản trị được coi là một khoa học?",
+    "options": [
+      "Vì nó đòi hỏi sự khéo léo, linh hoạt và kinh nghiệm.",
+      "Vì nó là tổng hợp những “bí quyết” và “thủ đoạn” trong kinh doanh.",
+      "Vì nó dựa trên sự hiểu biết các quy luật khách quan (tự nhiên, kỹ thuật, xã hội) và vận dụng các phương pháp khoa học (định lượng, tin học).",
+      "Vì nó là một nghề nghiệp đòi hỏi khả năng giao tiếp và thuyết phục."
+    ],
+    "answer": 2,
+    "explanation": "Quản trị được xem là khoa học vì dựa trên tri thức có hệ thống, quy luật khách quan và các phương pháp nghiên cứu như định lượng, phân tích dữ liệu. Kinh nghiệm và sự khéo léo bổ sung cho khoa học nhưng không thay thế nền tảng đó."
+  },
+  {
+    "id": 17,
+    "question": "Khái niệm lập kế hoạch bao gồm việc xác định các yếu tố nào sau đây?",
+    "options": [
+      "Đề ra quy tắc, thủ tục và phân bổ ngân sách.",
+      "Xác định mục tiêu, xây dựng chiến lược và đề ra các phương pháp để đạt được mục tiêu.",
+      "Phân công, tổ chức quản lý, trả công lao động.",
+      "Kiểm tra, đo lường việc thực hiện và điều chỉnh sai lệch."
+    ],
+    "answer": 1,
+    "explanation": "Lập kế hoạch xác định mục tiêu cần đạt, lựa chọn chiến lược và phương pháp để đi tới mục tiêu. Phân công nhân sự thuộc tổ chức; đo lường sai lệch thuộc kiểm tra."
+  },
+  {
+    "id": 18,
+    "question": "Mục đích của chức năng lập kế hoạch đối với tổ chức là gì?",
+    "options": [
+      "Xây dựng văn hóa tổ chức.",
+      "Duy trì kỷ luật, kỷ cương.",
+      "Phát triển có định hướng.",
+      "Tuyển dụng và đào tạo nhân viên."
+    ],
+    "answer": 2,
+    "explanation": "Lập kế hoạch giúp tổ chức xác định hướng đi và ưu tiên trước khi hành động, nhờ đó phát triển có định hướng thay vì phản ứng rời rạc với từng sự việc."
+  },
+  {
+    "id": 19,
+    "question": "Trong sơ đồ tháp kế hoạch, Mục đích (Purpose) được định nghĩa là gì?",
+    "options": [
+      "Hình ảnh lý tưởng về tổ chức trong tương lai.",
+      "Kết quả mong muốn đạt được sau khi thực hiện kế hoạch.",
+      "Những giả định cơ bản về lý do tồn tại của tổ chức.",
+      "Động cơ hoạt động trong dài hạn của tổ chức."
+    ],
+    "answer": 2,
+    "explanation": "Purpose (mục đích) trả lời câu hỏi tổ chức tồn tại để làm gì, tức những giả định nền tảng về lý do tồn tại. Hình ảnh mong muốn trong tương lai thường gắn với tầm nhìn."
+  },
+  {
+    "id": 20,
+    "question": "Nguyên tắc lập kế hoạch nào sau đây đảm bảo rằng kế hoạch có thể thay đổi để thích ứng khi môi trường biến động?",
+    "options": [
+      "Chủ động lập kế hoạch.",
+      "Phối hợp và có thứ tự ưu tiên.",
+      "Đảm bảo tính linh hoạt.",
+      "Xây dựng môi trường lập và thực hiện kế hoạch."
+    ],
+    "answer": 2,
+    "explanation": "Tính linh hoạt cho phép điều chỉnh kế hoạch khi điều kiện và môi trường thay đổi. Kế hoạch tốt cần có định hướng nhưng không cứng nhắc trước thông tin mới."
+  },
+  {
+    "id": 21,
+    "question": "Quy tắc (Rule) trong quản trị được định nghĩa là gì?",
+    "options": [
+      "Chương trình hành động tổng quát nhằm đạt được mục tiêu.",
+      "Một chuỗi các hoạt động chi tiết theo trình tự thời gian.",
+      "Giải thích những công việc được hoặc không được phép làm.",
+      "Biện pháp được sử dụng trong quá trình thực hiện mục tiêu chiến lược."
+    ],
+    "answer": 2,
+    "explanation": "Quy tắc xác định hành vi hoặc công việc được phép và không được phép thực hiện. Điểm cốt lõi là tính chỉ dẫn rõ ràng, bắt buộc, không phải một chuỗi bước hay chương trình tổng quát."
+  },
+  {
+    "id": 22,
+    "question": "Bước đầu tiên trong quy trình lập kế hoạch là gì?",
+    "options": [
+      "Xác định mục tiêu.",
+      "Đánh giá các phương án.",
+      "Nhận thức cơ hội (Tìm kiếm, phân tích và sàng lọc cơ hội kinh doanh).",
+      "Xem xét các điều kiện tiền đề."
+    ],
+    "answer": 2,
+    "explanation": "Theo trình tự trong đề, lập kế hoạch bắt đầu bằng nhận thức cơ hội: quan sát, tìm kiếm và sàng lọc cơ hội trước khi đặt mục tiêu và phát triển phương án."
+  },
+  {
+    "id": 23,
+    "question": "MBO (Management By Objectives) là một phương pháp quản trị trong đó người quản lý và nhân viên cùng xác định điều gì?",
+    "options": [
+      "Chiến lược phát triển dài hạn.",
+      "Quy trình hoạt động hàng ngày.",
+      "Mục tiêu cho từng phòng, từng dự án, và từng người.",
+      "Ngân sách chi tiêu tổng thể."
+    ],
+    "answer": 2,
+    "explanation": "MBO là quản trị theo mục tiêu, trong đó người quản lý và nhân viên cùng thống nhất mục tiêu cụ thể cho bộ phận, dự án và cá nhân; kết quả sau đó được đánh giá dựa trên mức độ hoàn thành."
+  },
+  {
+    "id": 24,
+    "question": "Đặc trưng cơ bản của Thủ tục/Quy trình (Procedure/Process) là gì?",
+    "options": [
+      "Được áp dụng trong thời gian tương đối dài.",
+      "Hướng dẫn suy nghĩ và hành động của những người thực hiện kế hoạch.",
+      "Giải thích những công việc không được phép làm.",
+      "Hướng dẫn hành động của các nhân viên, đảm bảo công việc được thực hiện một cách thống nhất."
+    ],
+    "answer": 3,
+    "explanation": "Thủ tục/quy trình mô tả trình tự hoặc cách thức hành động để công việc được thực hiện thống nhất. Nó giúp những người khác nhau thực hiện nhiệm vụ theo một chuẩn chung."
+  },
+  {
+    "id": 25,
+    "question": "Một công ty đặt mục tiêu: \"Tăng trưởng tốt trong năm nay\". Mục tiêu này vi phạm nghiêm trọng tiêu chí nào trong mô hình SMART?",
+    "options": [
+      "Realistic (Thực tiễn).",
+      "Achievable (Có thể đạt được).",
+      "Time-bound (Có thời hạn xác định).",
+      "Specific (Cụ thể) và Measurable (Đo lường được)."
+    ],
+    "answer": 3,
+    "explanation": "“Tăng trưởng tốt” không nói rõ tăng bao nhiêu và đo bằng chỉ số nào, nên thiếu Specific và Measurable. Một mục tiêu SMART phải cụ thể và có thước đo kiểm chứng được."
+  },
+  {
+    "id": 26,
+    "question": "Trong quá trình lập kế hoạch, sau khi đã Xác định mục tiêu và Xem xét các điều kiện tiền đề, bước tiếp theo cần thực hiện là gì?",
+    "options": [
+      "Đánh giá các phương án.",
+      "Lựa chọn phương án tối ưu.",
+      "Xây dựng các phương án (Xây dựng một số phương án thực hiện khác nhau).",
+      "Xây dựng ngân quỹ."
+    ],
+    "answer": 2,
+    "explanation": "Sau khi xác định mục tiêu và xem xét các điều kiện tiền đề, cần xây dựng nhiều phương án khác nhau. Chỉ khi có các lựa chọn mới có thể đánh giá và chọn phương án phù hợp nhất."
+  },
+  {
+    "id": 27,
+    "question": "Kế hoạch nào dưới đây được phân loại là Kế hoạch tác nghiệp theo cấp quản lý ban hành?",
+    "options": [
+      "Mục tiêu Tăng trưởng doanh thu 15% của toàn công ty trong 5 năm.",
+      "Mục tiêu Tăng thời gian vận hành các loại thiết bị lên tới 85% của Phòng kỹ thuật.",
+      "Sứ mệnh của tổ chức.",
+      "Tầm nhìn của tổ chức trong 10 năm."
+    ],
+    "answer": 1,
+    "explanation": "Chỉ tiêu thời gian vận hành thiết bị của riêng Phòng kỹ thuật là kế hoạch cấp bộ phận, cụ thể hóa mục tiêu chung thành công việc tác nghiệp. Mục tiêu tăng trưởng toàn công ty trong 5 năm mang tính chiến lược hơn."
+  },
+  {
+    "id": 28,
+    "question": "Nếu một kế hoạch được thiết lập để thực hiện một dự án cụ thể (ví dụ: xây dựng một nhà máy mới) và sẽ chấm dứt khi dự án hoàn thành, đây là loại kế hoạch nào theo mức độ sử dụng?",
+    "options": [
+      "Kế hoạch chiến lược.",
+      "Kế hoạch hiện hành.",
+      "Kế hoạch một lần.",
+      "Kế hoạch định hướng."
+    ],
+    "answer": 2,
+    "explanation": "Kế hoạch phục vụ một dự án riêng và kết thúc khi dự án hoàn thành là kế hoạch một lần. Nó không được thiết kế để lặp lại thường xuyên như chính sách hoặc thủ tục hiện hành."
+  },
+  {
+    "id": 29,
+    "question": "Khi một nhà quản trị đang thực hiện phân tích \"Đối thủ cạnh tranh, Khách hàng, Nhà cung cấp\", họ đang dựa vào căn cứ nào để lập kế hoạch?",
+    "options": [
+      "Yếu tố bên ngoài.",
+      "Yếu tố bên trong.",
+      "Yếu tố tài chính.",
+      "Năng lực nhân lực."
+    ],
+    "answer": 0,
+    "explanation": "Đối thủ cạnh tranh, khách hàng và nhà cung cấp đều nằm ngoài ranh giới nội bộ doanh nghiệp. Phân tích chúng là xem xét các yếu tố bên ngoài khi lập kế hoạch."
+  },
+  {
+    "id": 30,
+    "question": "Khi một công ty quyết định \"thực hiện R&D sữa công thức pha sẵn\" để đạt mục tiêu tăng doanh thu 10%, đây là ví dụ về yếu tố nào trong lập kế hoạch?",
+    "options": [
+      "Mục tiêu.",
+      "Chính sách.",
+      "Phương án hành động (hoặc chiến lược).",
+      "Ngân quỹ."
+    ],
+    "answer": 2,
+    "explanation": "Tăng doanh thu 10% là mục tiêu; thực hiện R&D để phát triển sản phẩm là cách thức/chiến lược hành động nhằm đạt mục tiêu. Phương án trả lời câu hỏi tổ chức sẽ làm gì để đạt kết quả mong muốn."
+  },
+  {
+    "id": 31,
+    "question": "Theo nguyên tắc phối hợp các loại mục tiêu, điều gì phải được đảm bảo giữa các mục tiêu khác nhau trong tổ chức (ví dụ: mục tiêu công ty và mục tiêu phòng ban)?",
+    "options": [
+      "Tính linh hoạt.",
+      "Đảm bảo sự thống nhất các mục tiêu.",
+      "Tính cụ thể (Specific).",
+      "Tính thực tiễn (Realistic)."
+    ],
+    "answer": 1,
+    "explanation": "Mục tiêu công ty và mục tiêu phòng ban cần thống nhất, hỗ trợ lẫn nhau. Nếu mỗi bộ phận theo đuổi mục tiêu xung đột, tổ chức có thể đạt kết quả cục bộ nhưng thất bại ở cấp toàn công ty."
+  },
+  {
+    "id": 32,
+    "question": "Tại sao Lập kế hoạch được coi là chức năng quản trị chính yếu và mở đường cho tất cả các chức năng quản trị khác?",
+    "options": [
+      "Vì lập kế hoạch tập trung vào việc tổ chức nhân sự.",
+      "Vì lập kế hoạch đảm bảo tính linh hoạt cho tổ chức.",
+      "Vì lập kế hoạch thiết lập mục tiêu và tiêu chuẩn hành động, làm cơ sở để thực hiện Tổ chức, Lãnh đạo và Kiểm tra.",
+      "Vì lập kế hoạch luôn được thực hiện ở cấp quản trị cao nhất."
+    ],
+    "answer": 2,
+    "explanation": "Lập kế hoạch tạo ra mục tiêu và tiêu chuẩn hành động. Đây là căn cứ để tổ chức phân công nguồn lực, lãnh đạo hướng dẫn thực hiện và kiểm tra so sánh kết quả với mục tiêu."
+  },
+  {
+    "id": 33,
+    "question": "Trong quy trình lập kế hoạch, tại sao bước \"Xem xét các điều kiện tiền đề\" (Bước 3) lại quan trọng ngay sau khi xác định mục tiêu (Bước 2)?",
+    "options": [
+      "Để đảm bảo mục tiêu đã xác định tuân thủ nguyên tắc SMART.",
+      "Để bắt đầu xây dựng ngân quỹ.",
+      "Để tạo ra một khung cảnh chung (dự báo về môi trường, nguồn lực) làm cơ sở thực tế cho việc xây dựng và đánh giá các phương án hành động sau này.",
+      "Để phân tích định tính và định lượng tính khả thi của mục tiêu."
+    ],
+    "answer": 2,
+    "explanation": "Điều kiện tiền đề là các giả định/dự báo về môi trường và nguồn lực. Chúng tạo bối cảnh thực tế để xây dựng và đánh giá phương án, thay vì lập kế hoạch trong khoảng trống."
+  },
+  {
+    "id": 34,
+    "question": "Nếu một tổ chức nhận thấy có nhiều cơ hội kinh doanh mới xuất hiện nhưng lại có nguồn lực tài chính hạn chế, hành động chiến lược cấp thiết nhất trong quá trình hoạch định là gì (trong 8 bước)?",
+    "options": [
+      "Tuyển dụng thêm nhân viên giỏi.",
+      "Tập trung vào Bước 1: Nhận thức cơ hội.",
+      "Tập trung vào Bước 5: Đánh giá và Bước 6: Lựa chọn phương án tối ưu, dựa trên khả năng tài chính (yếu tố bên trong).",
+      "Thay đổi sứ mệnh của tổ chức."
+    ],
+    "answer": 2,
+    "explanation": "Khi tiền bạc hạn chế, tổ chức phải so sánh các phương án theo nguồn lực thực có và chọn phương án tối ưu. Vì vậy trọng tâm là đánh giá và lựa chọn, không phải chỉ tiếp tục liệt kê cơ hội."
+  },
+  {
+    "id": 35,
+    "question": "Công ty Cổ phần Sữa KTmilk chủ động điều chỉnh công thức sản xuất và bao bì sản phẩm sữa hạt ngay khi nhận thấy xu hướng tiêu dùng xanh và giảm đường gia tăng mạnh mẽ tại các đô thị lớn. Đồng thời, công ty cũng ký hợp đồng bao tiêu nguyên liệu dài hạn với các trang trại bò sữa địa phương để tránh rủi ro biến động giá thức ăn chăn nuôi nhập khẩu. Theo tiếp cận quản trị hệ thống, KTmilk đang thể hiện đặc trưng nào?",
+    "options": [
+      "Hệ thống khép kín, tự cung tự cấp nguồn lực và độc lập hoàn toàn với sự thay đổi của môi trường vĩ mô bên ngoài.",
+      "Hệ thống mở tương tác hai chiều, vừa thu nhận tín hiệu/nguồn lực từ môi trường vừa biến đổi để thích ứng và tác động lại.",
+      "Hệ thống phân tán, chia nhỏ các quyết định quản trị cho các đại lý bán lẻ tự quyết định giá bán và chủng loại hàng hóa.",
+      "Hệ thống cố định, duy trì nguyên vẹn các quy trình quản trị truyền thống bất chấp sự biến động của thị trường."
+    ],
+    "answer": 1,
+    "explanation": "Hệ thống mở liên tục trao đổi với môi trường: nhận tín hiệu nhu cầu, tiếp nhận nguồn lực, điều chỉnh hoạt động và tạo tác động trở lại. Việc đổi công thức theo xu hướng và ký hợp đồng đầu vào thể hiện sự tương tác đó."
+  },
+  {
+    "id": 36,
+    "question": "Giám đốc vận hành chuỗi may mặc VT áp dụng phương pháp nghiên cứu thời gian và thao tác để đo lường chính xác từng chuyển động của công nhân trên dây chuyền may áo sơ mi. Từ đó, ông thiết lập định mức lao động chuẩn cho mỗi ca làm việc và áp dụng chế độ trả lương theo sản phẩm lũy tiến. Giải pháp quản trị này vận dụng trực tiếp nguyên lý của trường phái lý thuyết nào?",
+    "options": [
+      "Trường phái Quản trị Hành chính của Henri Fayol với tập trung vào 14 nguyên tắc tổ chức.",
+      "Trường phái Tương quan Nhân sự dựa trên các phát hiện từ cuộc thử nghiệm Hawthorne.",
+      "Trường phái Quản lý Khoa học của Frederick W. Taylor và vợ chồng Frank & Lillian Gilbreth.",
+      "Trường phái Quản trị Định lượng sử dụng các mô hình toán học và lý thuyết xếp hàng."
+    ],
+    "answer": 2,
+    "explanation": "Nghiên cứu thời gian và thao tác, thiết lập định mức lao động và trả lương theo sản phẩm là dấu hiệu điển hình của Quản lý Khoa học. Taylor, Frank Gilbreth và Lillian Gilbreth nghiên cứu cách chuẩn hóa, cải tiến thao tác và năng suất."
+  },
+  {
+    "id": 37,
+    "question": "Bà Nguyễn Thị Phương Thảo, Chủ tịch HĐQT Vietjet Air, dành phần lớn thời gian làm việc để phân tích xu hướng biến động giá nhiên liệu bay toàn cầu, đàm phán hợp đồng mua máy bay hàng tỷ USD với Boeing/Airbus và hoạch định chiến lược mở rộng đường bay quốc tế. Dựa trên nghiên cứu của Robert Katz về kỹ năng quản trị, nhóm kỹ năng nào đóng vai trò quyết định nhất đối với sự thành công của bà Thảo ở cấp quản trị này?",
+    "options": [
+      "Kỹ năng kỹ thuật (Technical skills) chuyên sâu về vận hành buồng lái và sửa chữa động cơ máy bay.",
+      "Kỹ năng giao tiếp ứng xử trực tiếp với hành khách tại các quầy làm thủ tục sân bay.",
+      "Kỹ năng hướng dẫn thao tác chi tiết cho đội ngũ tiếp viên hàng không trên các chuyến bay.",
+      "Kỹ năng khái quát hóa/nhận thức (Conceptual skills) và tư duy chiến lược tầm vĩ mô."
+    ],
+    "answer": 3,
+    "explanation": "Nhà quản trị cấp cao phải nhìn toàn cảnh, phân tích biến động lớn và hoạch định chiến lược, nên kỹ năng khái quát/nhận thức rất quan trọng. Kỹ năng kỹ thuật chuyên sâu thường thiết yếu hơn ở cấp trực tiếp vận hành."
+  },
+  {
+    "id": 38,
+    "question": "Khi xảy ra sự cố kỹ thuật lộ thông tin khách hàng tại một công ty công nghệ tài chính (Fintech), Tổng Giám đốc công ty lập tức chủ trì họp báo xin lỗi công khai, trực tiếp đàm phán với Cục An toàn thông tin để xử lý hậu quả và cam kết bồi thường cho người dùng. Trong tình huống khủng hoảng này, Tổng Giám đốc đang thực hiện những vai trò quản trị nào theo phân loại của Henry Mintzberg?",
+    "options": [
+      "Nhóm vai trò quan hệ con người: Vai trò người đại diện và người lãnh đạo.",
+      "Nhóm vai trò thông tin: Vai trò người thu thập và phổ biến thông tin.",
+      "Nhóm vai trò thông tin (Người phát ngôn) và nhóm vai trò quyết định (Người giải quyết xáo trộn, Người đàm phán).",
+      "Nhóm vai trò quyết định: Vai trò doanh nhân và người phân bổ nguồn lực."
+    ],
+    "answer": 2,
+    "explanation": "Họp báo xin lỗi là truyền thông ra bên ngoài (người phát ngôn); xử lý khủng hoảng là giải quyết xáo trộn; đàm phán với cơ quan liên quan là người đàm phán. Các vai trò này thuộc nhóm thông tin và nhóm quyết định."
+  },
+  {
+    "id": 39,
+    "question": "Tập đoàn Masan tiến hành đánh giá thị trường để chuẩn bị ra mắt dòng sản phẩm nước mắm giảm mặn. Đội ngũ nghiên cứu chỉ ra rằng: Chính phủ vừa ban hành Nghị định mới về kiểm soát hàm lượng muối trong thực phẩm chế biến (Yếu tố Pháp lý/Chính trị), đồng thời thu nhập bình quân của tầng lớp trung lưu gia tăng dẫn đến xu hướng sẵn sàng trả giá cao cho thực phẩm bảo vệ sức khỏe (Yếu tố Kinh tế/Văn hóa - Xã hội). Việc phân tích các yếu tố này thuộc nội dung nào?",
+    "options": [
+      "Phân tích môi trường nội bộ doanh nghiệp nhằm xác định điểm mạnh và điểm yếu sản xuất.",
+      "Phân tích môi trường vĩ mô (PESTLE) nhằm nhận diện các cơ hội và đe dọa từ bên ngoài.",
+      "Phân tích môi trường ngành (5 lực lượng cạnh tranh của Michael Porter).",
+      "Đánh giá năng lực cốt lõi và chuỗi giá trị nội bộ của phòng R&D Masan."
+    ],
+    "answer": 1,
+    "explanation": "PESTLE phân tích các yếu tố vĩ mô như chính trị, pháp lý, kinh tế, xã hội, công nghệ, môi trường và pháp lý. Những yếu tố này giúp nhận diện cơ hội và đe dọa bên ngoài, khác với phân tích nguồn lực nội bộ."
+  },
+  {
+    "id": 40,
+    "question": "Thị trường gọi xe công nghệ tại Việt Nam (Grab, Gojek, Be, Xanh SM) có đặc điểm: Khách hàng có thể dễ dàng chuyển đổi giữa các ứng dụng gọi xe chỉ trong vài giây trên điện thoại thông minh mà không tốn bất kỳ chi phí chuyển đổi (Switching cost) nào. Áp lực cạnh tranh này thuộc lực lượng nào trong mô hình 5 lực lượng cạnh tranh của Michael Porter?",
+    "options": [
+      "Quyền lực thương lượng của Nhà cung cấp (các tài xế công nghệ và công ty cho thuê xe).",
+      "Rào cản gia nhập thị trường của các đối thủ cạnh tranh tiềm tàng mới.",
+      "Quyền lực thương lượng của Khách hàng (người sử dụng dịch vụ đặt xe).",
+      "Áp lực từ các sản phẩm và dịch vụ thay thế như tàu hỏa và máy bay đường dài."
+    ],
+    "answer": 2,
+    "explanation": "Khi khách hàng dễ chuyển ứng dụng và gần như không mất chi phí chuyển đổi, họ có nhiều lựa chọn và có thể gây sức ép lên giá, chất lượng. Đây là quyền lực thương lượng của khách hàng trong mô hình 5 lực lượng Porter."
+  },
+  {
+    "id": 41,
+    "question": "Giám đốc Chuỗi cung ứng Tập đoàn KT Milk chia sẻ: \"Lập kế hoạch không phải là cố gắng dự báo chính xác 100% tương lai, mà là chuẩn bị cho tổ chức khả năng chủ động ứng phó với tính bất định của thời tiết và giá nguyên liệu\". Khẳng định này làm nổi bật vai trò cốt lõi nào của chức năng lập kế hoạch?",
+    "options": [
+      "Giảm thiểu tính bất định và rủi ro bằng cách buộc nhà quản trị phải nhìn về phía trước và chuẩn bị kịch bản ứng phó.",
+      "Triệt tiêu hoàn toàn mọi sự thay đổi của môi trường kinh doanh vĩ mô trong dài hạn.",
+      "Thay thế hoàn toàn cho công tác kiểm tra và giám sát hoạt động của nhân viên cấp dưới.",
+      "Đảm bảo doanh nghiệp luôn đạt lợi nhuận tối đa trong mọi điều kiện thị trường mà không cần điều chỉnh."
+    ],
+    "answer": 0,
+    "explanation": "Lập kế hoạch không thể loại bỏ bất định, nhưng buộc tổ chức nhìn trước, chuẩn bị các kịch bản và giảm rủi ro bị động. Đây là vai trò giảm thiểu tính bất định và rủi ro."
+  },
+  {
+    "id": 42,
+    "question": "Tập đoàn Điện tử Samsung đề ra mục tiêu: \"Trở thành tập đoàn dẫn đầu toàn cầu về thiết bị bán dẫn AI vào năm 2030 với ngân sách R&D 100 tỷ USD\" (Kế hoạch A). Để thực hiện, Giám đốc Nhà máy Samsung Thái Nguyên lập bản tiến độ sản xuất chi tiết từng ca làm việc cho tháng 11/2026 (Kế hoạch B). Phân loại hai kế hoạch này như thế nào?",
+    "options": [
+      "Kế hoạch A là Kế hoạch tác nghiệp ngắn hạn; Kế hoạch B là Kế hoạch chiến lược dài hạn.",
+      "Kế hoạch A là Kế hoạch chiến lược (dài hạn, quy mô toàn tập đoàn); Kế hoạch B là Kế hoạch tác nghiệp (ngắn hạn, cụ thể hóa cho bộ phận).",
+      "Kế hoạch A là Kế hoạch sử dụng một lần; Kế hoạch B là Kế hoạch hiện hành cố định.",
+      "Kế hoạch A và Kế hoạch B đều là Kế hoạch tác nghiệp do cấp quản trị trung trung xây dựng."
+    ],
+    "answer": 1,
+    "explanation": "Kế hoạch toàn tập đoàn đến năm 2030 là định hướng dài hạn, quy mô lớn nên mang tính chiến lược. Lịch sản xuất theo ca cho một nhà máy trong một tháng là cụ thể, ngắn hạn và mang tính tác nghiệp."
+  },
+  {
+    "id": 43,
+    "question": "Tập đoàn Trung Nguyên Legend tuyên bố: \"Xây dựng một cộng đồng cà phê tri thức và nâng cao giá trị cà phê Việt Nam trên toàn cầu\" (Văn bản X). Để hiện thực hóa, Ban Lãnh đạo đề ra mục tiêu: \"Đạt mốc 1.000 không gian Trung Nguyên E-Coffee tại Đông Nam Á vào năm 2028\" (Văn bản Y). Vị trí của hai văn bản này trên Tháp kế hoạch tổ chức là gì?",
+    "options": [
+      "Văn bản X là Mục tiêu tác nghiệp cấp cơ sở; Văn bản Y là Tuyên bố Sứ mệnh tổ chức.",
+      "Văn bản X là Kế hoạch sử dụng một lần; Văn bản Y là Quy tắc ứng xử nội bộ.",
+      "Văn bản X là Ngân sách tài chính; Văn bản Y là Thủ tục vận hành chuẩn.",
+      "Văn bản X là Tuyên bố Sứ mệnh/Tầm nhìn (đỉnh tháp); Văn bản Y là Mục tiêu chiến lược (cấp trung trên tháp)."
+    ],
+    "answer": 3,
+    "explanation": "Tuyên bố xây dựng cộng đồng cà phê tri thức thể hiện lý do/định hướng tồn tại ở tầng đỉnh của tháp kế hoạch. Mục tiêu 1.000 không gian vào năm 2028 là mục tiêu chiến lược có chỉ tiêu và thời hạn."
+  },
+  {
+    "id": 44,
+    "question": "Ban Giám đốc Công ty Thương mại Điện tử TK đưa ra mục tiêu cho bộ phận Logistics: \"Nâng cao chất lượng dịch vụ giao hàng nhanh trong thời gian tới\". Trưởng phòng Logistics nhận thấy phát biểu này chưa đạt chuẩn SMART. Phát biểu nào sau đây đã chuẩn hóa mục tiêu trên theo đúng nguyên tắc SMART?",
+    "options": [
+      "Tỷ lệ giao hàng đúng hẹn đạt 98% và giảm thời gian giao hàng trung bình xuống dưới 2 giờ tại khu vực TP.HCM trong QIV/2026.",
+      "Cố gắng hết sức để trở thành trang thương mại điện tử có dịch vụ giao hàng tốt nhất Việt Nam.",
+      "Mua thêm 500 xe máy điện cho nhân viên giao hàng để tăng tốc độ di chuyển trên đường phố.",
+      "Yêu cầu toàn bộ nhân viên giao hàng phải có thái độ thân thiện và lịch sự khi gặp khách hàng."
+    ],
+    "answer": 0,
+    "explanation": "Mục tiêu giao hàng đạt 98%, dưới 2 giờ, tại TP.HCM trong quý IV/2026 có chỉ số đo lường, mức đích, phạm vi và thời hạn. Các lựa chọn còn lại hoặc mơ hồ, hoặc là hoạt động/biện pháp chứ chưa phải mục tiêu SMART hoàn chỉnh."
+  },
+  {
+    "id": 45,
+    "question": "Tại Công ty Phần mềm MI, Tổng Giám đốc không áp đặt chỉ số KPI từ trên xuống mà cùng ngồi lại với từng Trưởng bộ phận để thảo luận, thống nhất mục tiêu quý. Các Trưởng bộ phận sau đó tiếp tục bàn bạc với nhân viên cấp dưới để tự đăng ký mục tiêu cá nhân gắn với mục tiêu chung. Cuối quý, việc đánh giá thưởng phạt căn cứ chính xác vào mức độ hoàn thành mục tiêu đã cam kết. Quá trình này mô tả phương pháp quản trị nào?",
+    "options": [
+      "Phương pháp Quản trị theo Quy trình tự động hóa (BPR).",
+      "Phương pháp Quản trị theo Mục tiêu (MBO - Management by Objectives) với sự tham gia dân chủ hai chiều.",
+      "Phương pháp Quản trị Mệnh lệnh Hành chính tập trung tuyệt đối.",
+      "Phương pháp Quản trị Tự do không kiểm soát chỉ tiêu."
+    ],
+    "answer": 1,
+    "explanation": "MBO nhấn mạnh sự tham gia hai chiều khi cấp quản lý và nhân viên cùng thống nhất mục tiêu, sau đó đánh giá kết quả theo mục tiêu đã cam kết. Đây không phải mệnh lệnh áp KPI đơn phương."
+  },
+  {
+    "id": 46,
+    "question": "Chuỗi bán lẻ Bách Hóa Xanh chuẩn bị mở rộng sang thị trường miền Bắc. Trước khi đề xuất các mục tiêu doanh thu hay phương án địa điểm, Ban Dự án dành 2 tháng để thu thập thông tin về mật độ dân cư, mức thu nhập, thói quen đi chợ truyền thống và danh tính các đối thủ cạnh tranh hiện hữu tại Hà Nội. Ban Dự án đang thực hiện bước nào trong quy trình 8 bước lập kế hoạch?",
+    "options": [
+      "Bước 3: Đánh giá các phương án hành động để lựa chọn.",
+      "Bước 5: Quyết định lựa chọn phương án tối ưu nhất.",
+      "Bước 1: Nhận thức/Đánh giá cơ hội và phân tích môi trường.",
+      "Bước 8: Ngân quỹ hóa kế hoạch bằng các con số tài chính."
+    ],
+    "answer": 2,
+    "explanation": "Thu thập dữ liệu thị trường, dân cư, thu nhập và đối thủ trước khi đặt mục tiêu là nhận thức/đánh giá cơ hội và phân tích môi trường. Đây là bước đầu giúp hiểu tình hình trước khi lập phương án."
+  },
+  {
+    "id": 47,
+    "question": "Trong bối cảnh xung đột địa chính trị làm tuyến đường hàng hải qua kênh đào Suez bị gián đoạn, Giám đốc Xuất nhập khẩu Công ty Dệt may đã xây dựng sẵn 3 kịch bản vận chuyển: (1) Đường biển truyền thống qua Suez; (2) Đường biển vòng qua Hảo Vọng; (3) Đường sắt liên vận Á - Âu. Ngay khi sự cố xảy ra, công ty lập tức chuyển sang kịch bản 2 mà không bị thụ động. Đây là ví dụ về kỹ thuật lập kế hoạch nào?",
+    "options": [
+      "Lập kế hoạch ngân sách cố định không thay đổi.",
+      "Lập kế hoạch tác nghiệp đơn lẻ không có dự phòng.",
+      "Lập kế hoạch duy nhất dựa trên giả định môi trường ổn định.",
+      "Lập kế hoạch tình huống/dự phòng dựa trên xây dựng kịch bản ứng phó rủi ro."
+    ],
+    "answer": 3,
+    "explanation": "Doanh nghiệp chuẩn bị nhiều kịch bản vận chuyển rồi chuyển sang kịch bản thay thế khi tuyến chính bị gián đoạn. Đó là lập kế hoạch tình huống/dự phòng để ứng phó rủi ro."
+  },
+  {
+    "id": 48,
+    "question": "Một công ty thời trang nhanh (Fast Fashion) như SHEIN hay Zara thiết lập kế hoạch sản xuất theo tuần: Chỉ sản xuất số lượng nhỏ (200 chiếc) cho mỗi mẫu thiết kế mới, theo dõi dữ liệu bán hàng thực tế trên ứng dụng di động trong 3 ngày; nếu mẫu nào đắt hàng sẽ lập tức tăng sản lượng lên 50.000 chiếc trong vòng 48 giờ. Chiến lược lập kế hoạch này tuân thủ tốt nhất nguyên tắc nào?",
+    "options": [
+      "Nguyên tắc Cố định mục tiêu dài hạn không bao giờ thay đổi.",
+      "Nguyên tắc Tập trung quyền lực tuyệt đối vào nhà sáng lập.",
+      "Nguyên tắc Kiểm tra độc lập tách rời khỏi quá trình sản xuất.",
+      "Nguyên tắc Linh hoạt - kế hoạch có khả năng điều chỉnh nhanh chóng theo tín hiệu thị trường."
+    ],
+    "answer": 3,
+    "explanation": "Sản xuất thử ít, theo dõi dữ liệu bán hàng rồi nhanh chóng điều chỉnh sản lượng cho thấy kế hoạch linh hoạt theo tín hiệu thị trường. Kế hoạch được cập nhật thay vì cố định bất chấp thực tế."
+  },
+  {
+    "id": 49,
+    "question": "Trưởng phòng Bán lẻ thuộc Ngân hàng KBank xây dựng bản kế hoạch chi tiết giao chỉ tiêu phát hành thẻ tín dụng cho từng nhân viên giao dịch theo từng tuần trong Tháng 12/2026, kèm theo quy định thưởng nóng cho người đạt chỉ tiêu ngày. Đây là loại kế hoạch nào?",
+    "options": [
+      "Kế hoạch Chiến lược vĩ mô thời hạn 10 năm.",
+      "Kế hoạch Tác nghiệp ngắn hạn cụ thể hóa chiến lược bán lẻ thành hành động hàng ngày/tuần.",
+      "Kế hoạch Hiện hành dài hạn áp dụng cho toàn ngân hàng.",
+      "Tuyên bố Sứ mệnh của Ngân hàng VPBank."
+    ],
+    "answer": 1,
+    "explanation": "Giao chỉ tiêu theo từng nhân viên, từng tuần và gắn với hoạt động hằng ngày là kế hoạch tác nghiệp ngắn hạn. Nó chuyển định hướng bán lẻ thành nhiệm vụ cụ thể để thực hiện."
+  },
+  {
+    "id": 50,
+    "question": "Hãng hàng không H Airways dự kiến mở đường bay thẳng Hà Nội - London. Trong quá trình lập kế hoạch, Ban Chiến lược đã đưa ra các giả định về: Giá nhiên liệu Jet A1 ở mức 90 USD/thùng, Tỷ giá USD/VND dao động quanh 25.500, và Tăng trưởng du lịch Châu Âu đạt 6%/ năm. Các giả định này được gọi là gì trong kỹ thuật lập kế hoạch?",
+    "options": [
+      "Các Tiền đề kế hoạch - các giả thiết về môi trường tương lai làm cơ sở xây dựng kế hoạch.",
+      "Các Quy tắc hành chính bắt buộc công nhân phải tuân thủ.",
+      "Bảng Ngân quỹ tài chính chính thức đã phê duyệt.",
+      "Các chỉ số KPI đánh giá hiệu quả cá nhân phi công."
+    ],
+    "answer": 0,
+    "explanation": "Các mức giá nhiên liệu, tỷ giá và tăng trưởng du lịch là giả định về điều kiện tương lai dùng làm cơ sở lập kế hoạch. Chúng được gọi là tiền đề kế hoạch, không phải ngân quỹ hay quy tắc."
+  },
+  {
+    "id": 51,
+    "question": "Khi tiến hành lập kế hoạch năm 2027, Hội đồng Quản trị Tập đoàn PT nhấn mạnh: \"Mục tiêu phải phản ánh rõ khát vọng phát triển nhưng phải dựa trên năng lực thực tế và định hướng tương lai\". Bước Thiết lập Mục tiêu có vai trò gì trong toàn bộ quy trình lập kế hoạch?",
+    "options": [
+      "Là bước cuối cùng chỉ thực hiện sau khi đã phân bổ xong nguồn lực tài chính.",
+      "Là bước phụ không bắt buộc nếu doanh nghiệp đã có sứ mệnh rõ ràng.",
+      "Là bước trung tâm định hướng cho tất cả các bước tiếp theo như phát triển tiền đề, xây dựng và chọn phương án.",
+      "Là bước thay thế hoàn toàn cho việc kiểm tra kiểm soát sau này."
+    ],
+    "answer": 2,
+    "explanation": "Mục tiêu là điểm định hướng để tổ chức phát triển tiền đề, xây dựng và chọn phương án. Nếu mục tiêu không rõ, các bước sau sẽ thiếu tiêu chuẩn để so sánh và quyết định."
+  },
+  {
+    "id": 52,
+    "question": "Công ty May X ban hành hai văn bản: Văn bản 1 quy định \"Công ty ưu tiên tuyển dụng con em cán bộ công nhân viên nếu đáp ứng đủ tiêu chuẩn chuyên môn\" (định hướng linh hoạt); Văn bản 2 quy định \"Nghiêm cấm hút thuốc lá trong khuôn viên nhà máy, vi phạm lần 1 sa thải ngay\" (bắt buộc tuyệt đối). Phân loại hai văn bản này?",
+    "options": [
+      "Văn bản 1 là Quy tắc cứng; Văn bản 2 là Chính sách hướng dẫn.",
+      "Văn bản 1 là Chính sách; Văn bản 2 là Quy tắc.",
+      "Văn bản 1 là Chương trình; Văn bản 2 là Ngân quỹ.",
+      "Cả hai văn bản đều là Kế hoạch chiến lược dài hạn."
+    ],
+    "answer": 1,
+    "explanation": "Chính sách đưa ra định hướng linh hoạt để hỗ trợ quyết định trong nhiều tình huống; quy tắc là yêu cầu cụ thể, bắt buộc được/không được làm. Vì vậy văn bản 1 là chính sách, văn bản 2 là quy tắc."
+  },
+  {
+    "id": 53,
+    "question": "Tập đoàn Kgroup triển khai \"Chương trình Chuyển đổi Xanh toàn diện 2026-2030\" bao gồm tổ hợp nhiều dự án (chuyển đổi xe bus điện, lắp điện mặt trời mái nhà toàn bộ Kcom, xây dựng quỹ phủ xanh). Chương trình này là tổ hợp của các yếu tố nào?",
+    "options": [
+      "Duy nhất một quy tắc kỷ luật lao động duy trì vĩnh viễn.",
+      "Một tập hợp bao gồm các mục tiêu, chính sách, thủ tục, quy tắc, các nhiệm vụ, các bước phải tiến hành, các nguồn lực cần sử dụng.",
+      "Một bảng cân đối kế toán tài chính không có mốc thời gian.",
+      "Sơ đồ tổ chức nhân sự cố định của tập đoàn."
+    ],
+    "answer": 1,
+    "explanation": "Một chương trình là tổ hợp có phối hợp của nhiều thành phần như mục tiêu, chính sách, thủ tục, quy tắc, nhiệm vụ, bước thực hiện và nguồn lực. Nó rộng hơn một quy tắc đơn lẻ."
+  },
+  {
+    "id": 54,
+    "question": "Để khắc phục tình trạng \"kế hoạch trên giấy\" không sát với thực tế sản xuất tại các chi nhánh, Tổng Giám đốc Tập đoàn Dệt may Y đã áp dụng giải pháp: Cho phép đại diện công đoàn và tổ trưởng sản xuất tại từng nhà máy cùng tham gia vào quá trình thảo luận lập kế hoạch ngay từ đầu, đồng thời thiết lập hệ thống thông tin phản hồi thời gian thực. Giải pháp này giúp điều gì?",
+    "options": [
+      "Tăng gấp đôi chi phí quản lý hành chính mà không mang lại giá trị.",
+      "Tăng tính cam kết, tạo sự đồng thuận và nâng cao độ chính xác của kế hoạch nhờ sự tham gia của cấp dưới.",
+      "Loại bỏ hoàn toàn vai trò quyết định của Tổng Giám đốc.",
+      "Kéo dài thời gian lập kế hoạch vô hạn định."
+    ],
+    "answer": 1,
+    "explanation": "Sự tham gia của công đoàn và tổ trưởng giúp kế hoạch phản ánh điều kiện thực tế tại nhà máy, đồng thời tăng cảm giác được tham gia và cam kết thực hiện. Phản hồi thường xuyên cũng giúp phát hiện sai lệch sớm hơn."
+  }
+]
